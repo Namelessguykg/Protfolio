@@ -1,0 +1,6 @@
+{
+  "name": "Developer Portfolio",
+  "description": "An elegant, well-organized single-page developer portfolio featuring a clean layout, projects, a photo gallery, contact form, and an interactive dev-themed mini-game.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,214 @@
+{
+  "projects": [
+    {
+      "id": "p1",
+      "title": "High-Availability Oracle RAC Cluster",
+      "description": "Designed and implemented a 3-node Oracle RAC (Real Application Clusters) 19c database cluster on Oracle Enterprise Linux with ASM storage.",
+      "category": "infrastructure",
+      "tags": [
+        "Oracle RAC",
+        "Oracle ASM",
+        "Grid Infrastructure",
+        "OEL Linux",
+        "RMAN"
+      ],
+      "image": "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=800&q=80",
+      "github": "https://github.com",
+      "liveUrl": "https://example.com",
+      "bullets": [
+        "Configured active-active clustering to eliminate single points of failure and maximize uptime.",
+        "Established Automatic Storage Management (ASM) with dynamic disk group rebalancing for I/O performance.",
+        "Set up RMAN backup strategy with multi-tiered backup schedules to tape and cloud storage.",
+        "Achieved 99.999% high availability and seamless application failover using Fast Application Notification."
+      ]
+    },
+    {
+      "id": "p2",
+      "title": "Zero-Downtime GoldenGate Migration",
+      "description": "Zero-downtime, cross-platform migration of a multi-terabyte production data warehouse from on-premise AIX to Oracle Cloud Infrastructure (OCI).",
+      "category": "migration",
+      "tags": [
+        "GoldenGate",
+        "Oracle OCI",
+        "Data Guard",
+        "PL/SQL",
+        "Database Migration"
+      ],
+      "image": "https://images.unsplash.com/photo-1614741118887-7a4ee193a5fa?auto=format&fit=crop&w=800&q=80",
+      "github": "https://github.com",
+      "liveUrl": "https://example.com",
+      "bullets": [
+        "Configured active-active unidirectional replication using Oracle GoldenGate to synchronize databases in real-time.",
+        "Performed schema refactoring and index optimization to support higher transaction throughput post-migration.",
+        "Created extensive pre- and post-migration validation scripts to ensure 100% data consistency.",
+        "Reduced planned cutover window from 24 hours to under 5 minutes for a critical financial application."
+      ]
+    },
+    {
+      "id": "p3",
+      "title": "Automated Performance Diagnostics Engine",
+      "description": "An automated monitoring and alerts dashboard that parses AWR/ASH data logs, tracks SQL execution plans, and flags degradation patterns.",
+      "category": "performance",
+      "tags": [
+        "AWR / ASH",
+        "SQL Tuning",
+        "Python Shell",
+        "OEM Cloud Control",
+        "Diagnostics"
+      ],
+      "image": "https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=800&q=80",
+      "github": "https://github.com",
+      "liveUrl": "https://example.com",
+      "bullets": [
+        "Programmed PL/SQL and Shell daemon scripts to continuously capture high-load SQL statements.",
+        "Correlated SQL plan changes with physical I/O spikes to automatically generate tuning recommendations.",
+        "Implemented custom OEM (Oracle Enterprise Manager) metrics and dashboard tracking.",
+        "Reduced system alerts and performance triage times by 60% through proactive plan baselines (SPM)."
+      ]
+    },
+    {
+      "id": "p4",
+      "title": "Database Security & Vault Integration",
+      "description": "Enterprise-wide implementation of Oracle Transparent Data Encryption (TDE), Database Vault, and Audit Vault to meet stringent compliance mandates.",
+      "category": "security",
+      "tags": [
+        "Oracle TDE",
+        "Database Vault",
+        "Audit Vault",
+        "Data Masking",
+        "SOX Compliance"
+      ],
+      "image": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
+      "github": "https://github.com",
+      "liveUrl": "https://example.com",
+      "bullets": [
+        "Deployed tablespace-level Transparent Data Encryption with Oracle Key Vault integration.",
+        "Configured Database Vault realms to prevent privileged administrative accounts from accessing sensitive payroll tables.",
+        "Designed unified auditing policies utilizing Syslog-based transport to Audit Vault.",
+        "Successfully passed 100% of SOX and PCI-DSS external compliance audit checkpoints."
+      ]
+    }
+  ],
+  "gallery": [
+    {
+      "id": "g1",
+      "title": "Database Admin Console",
+      "description": "My clean, dual-monitor workstation where high-availability clusters are designed and performance metrics monitored.",
+      "category": "work",
+      "imageUrl": "https://images.unsplash.com/photo-1547082299-de196ea013d6?auto=format&fit=crop&w=1000&q=80"
+    },
+    {
+      "id": "g2",
+      "title": "Chasing Coastal Sunset",
+      "description": "Capturing warm horizons and getting lost in coastal sounds during offline vacations.",
+      "category": "nature",
+      "imageUrl": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1000&q=80"
+    },
+    {
+      "id": "g3",
+      "title": "Tactile Keyboard Compilation",
+      "description": "Lubing switches and soldering mechanical PCB keypads for custom typing flows.",
+      "category": "hobbies",
+      "imageUrl": "https://images.unsplash.com/photo-1587829741301-dc798b83add3?auto=format&fit=crop&w=1000&q=80"
+    },
+    {
+      "id": "g4",
+      "title": "Midnight Diagnostics",
+      "description": "Analyzing high-load SQL execution plans and fine-tuning query indexes under a warm desk lamp.",
+      "category": "work",
+      "imageUrl": "https://images.unsplash.com/photo-1517694712202-14dd9538aa97?auto=format&fit=crop&w=1000&q=80"
+    },
+    {
+      "id": "g5",
+      "title": "Alpine Hiking Trail",
+      "description": "Exploring mountain crests to reset mental stacks and find creative peace.",
+      "category": "nature",
+      "imageUrl": "https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=1000&q=80"
+    },
+    {
+      "id": "g6",
+      "title": "Analog Book Stack",
+      "description": "Unwinding with hardcovers on clean systems, physics, and sci-fi world-building.",
+      "category": "hobbies",
+      "imageUrl": "https://images.unsplash.com/photo-1506880018603-83d5b814b5a6?auto=format&fit=crop&w=1000&q=80"
+    }
+  ],
+  "messages": [
+    {
+      "id": "msg-1783120511460",
+      "name": "Khandakar jamil md Imran fahim",
+      "email": "khandakerImran1731@gmail.com",
+      "subject": "Test: Sending Mail",
+      "message": "this is a test mail send from my website",
+      "date": "7/3/2026",
+      "read": false,
+      "emailStatus": "sent"
+    },
+    {
+      "id": "msg-1783119997530",
+      "name": "fahim",
+      "email": "khandakerimran1731@gmail.com",
+      "subject": "fa",
+      "message": "fakfakfakafakafakafak",
+      "date": "7/3/2026",
+      "read": false,
+      "emailStatus": "sent"
+    },
+    {
+      "id": "msg-1783118864600",
+      "name": "fahim",
+      "email": "fahimsworkinfo@gmail.com",
+      "subject": "try1",
+      "message": "try1sjdnvie eirjngkij jr",
+      "date": "7/3/2026",
+      "read": false
+    },
+    {
+      "id": "seed-1",
+      "name": "Khandakar jamil md Imran fahim",
+      "email": "khandakerimran1731@gmail.com",
+      "subject": "Database Communication Portal Established",
+      "message": "Hello and welcome! This is my portfolio database communications log. Any messages you submit in this form will be indexed and stored securely in the server backend and printed instantly in the control panel inbox! Feel free to test with a simulated transaction message.",
+      "date": "07/03/2026",
+      "read": false
+    }
+  ],
+  "skills": [
+    { "id": "s1", "name": "Oracle Database 19c / 21c / 23c", "level": 95, "category": "Oracle Database Administration" },
+    { "id": "s2", "name": "Backup & Recovery (RMAN)", "level": 94, "category": "Oracle Database Administration" },
+    { "id": "s3", "name": "Oracle ASM Storage Management", "level": 92, "category": "Oracle Database Administration" },
+    { "id": "s4", "name": "Multitenant CDB / PDB Architecture", "level": 90, "category": "Oracle Database Administration" },
+    { "id": "s5", "name": "PL/SQL Programming & Packages", "level": 88, "category": "Oracle Database Administration" },
+    { "id": "s6", "name": "SQL Tuning & AWR / ASH Analysis", "level": 95, "category": "Performance & High Availability" },
+    { "id": "s7", "name": "Oracle RAC (Real Application Clusters)", "level": 90, "category": "Performance & High Availability" },
+    { "id": "s8", "name": "Oracle GoldenGate Replication", "level": 88, "category": "Performance & High Availability" },
+    { "id": "s9", "name": "Active Data Guard Failover", "level": 92, "category": "Performance & High Availability" },
+    { "id": "s10", "name": "Memory Diagnostics (SGA / PGA)", "level": 89, "category": "Performance & High Availability" },
+    { "id": "s11", "name": "Linux System Administration (RHEL/OEL)", "level": 90, "category": "Infrastructure & DevOps Automation" },
+    { "id": "s12", "name": "Oracle Enterprise Manager (OEM) Cloud", "level": 91, "category": "Infrastructure & DevOps Automation" },
+    { "id": "s13", "name": "Shell / Bash / Python Automation", "level": 88, "category": "Infrastructure & DevOps Automation" },
+    { "id": "s14", "name": "Oracle Cloud Infrastructure (OCI)", "level": 84, "category": "Infrastructure & DevOps Automation" },
+    { "id": "s15", "name": "Database Upgrades & OPatch Management", "level": 89, "category": "Infrastructure & DevOps Automation" }
+  ],
+  "languages": [
+    { "id": "lang-1", "name": "English", "readRate": "fluent", "writeRate": "fluent", "speakingRate": "great" },
+    { "id": "lang-2", "name": "Bengali", "readRate": "fluent", "writeRate": "fluent", "speakingRate": "fluent" }
+  ],
+  "profile": {
+    "email": "fahimsworkinfo@gmail.com",
+    "linkedin": "https://www.linkedin.com/in/khandakar-jamil-md-imran-fahim-a90760404/",
+    "facebook": "https://www.facebook.com/K.J.MDIFahim",
+    "youtube": "https://www.youtube.com/@notsoinnocentguy69",
+    "github": "https://github.com/Namelessguykg",
+    "xUrl": "https://x.com",
+    "heroTitle": "Senior Oracle Database Administrator",
+    "heroSubtitle": "Administering, optimizing, and securing enterprise-scale Oracle database clusters. Committed to 99.999% SLA uptime, sub-millisecond query execution, and flawless backup resilience.",
+    "aboutName": "Khandakar jamil md Imran fahim",
+    "aboutRole": "Senior Oracle Database Administrator",
+    "aboutLocation": "Bangladesh",
+    "aboutPassion": "Maximizing throughput, security, and database resilience",
+    "aboutCurrentFocus": "Scaling cloud database infrastructure & zero-downtime clustering",
+    "aboutPara1": "For as long as I can remember, I've had a strong desire to configure, secure, and optimize complex data storage architectures. Over the years, that curiosity has translated into a full-time pursuit of administering mission-critical Oracle database estates.",
+    "aboutPara2": "I believe enterprise databases should be rock-solid, highly secured, and optimized for sub-millisecond query responses. From resolving row lock contentions and fine-tuning query execution plans to designing multi-site disaster recovery environments, I make sure the data layer operates flawlessly under peak production workloads."
+  }
+}
